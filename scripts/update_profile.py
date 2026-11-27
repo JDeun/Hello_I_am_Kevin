@@ -55,7 +55,7 @@ BADGE_ACCENT_COLOR = "1d4ed8"
 # Audit only. Deliberately just identifiers -- no prose, no ordering, no status.
 # Anything describing a project belongs in the README, where a human edits it.
 AUDITED = {
-    "SchemaRouter": "schemarouter",
+    # SchemaRouter is archived; its historical releases are not an active version claim.
     "Helm": "helm-agent-ops",
     "local_context": None,
 }

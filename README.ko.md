@@ -36,21 +36,31 @@
 
 ## 오픈소스
 
+실무와 일상에서 마주한 문제를 해결하는 도구를 만듭니다. 프로젝트마다 개발 단계가 다릅니다. 앞으로는 기능 확장보다 핵심 사용 흐름의 완성, 실제 사용 환경에서의 검증, 감당할 수 있는 개발 범위에 집중합니다.
+
+### 공개 릴리스가 있는 도구
+
 | 프로젝트 | 무엇인가 | 상태 |
 |---|---|---|
-| **[SchemaRouter](https://github.com/JDeun/SchemaRouter)** | OpenAPI·MCP·OPTIMADE·Python 도구를 한 카탈로그로 묶어 라우팅하고 실행 | `pip install schemarouter` · **v0.14.0** · MIT · [문서](https://jdeun.github.io/SchemaRouter/) |
-| **[Helm](https://github.com/JDeun/Helm)** | 오래 돌아가는 에이전트 워크스페이스를 운영하는 CLI | `pip install helm-agent-ops` · **v1.0.0** · MIT |
-| **[AudioScoreTool](https://github.com/JDeun/audio-score-tool)** | 음원·악보 이미지를 편집 가능한 출판 악보로 | 소스 · v0.8.0, 서명 배포 전 · Apache-2.0 |
-| **[LangTextFlow](https://github.com/JDeun/LangTextFlow)** | 현장에서 바로 쓰는 실시간 다국어 자막 | 소스 · pre-field alpha · Apache-2.0 |
-| **[local_context](https://github.com/JDeun/local_context)** | 에이전트에 위치·시각·날씨를 알려주되, 좌표는 클라우드가 아닌 내 기기에만 | **v0.1.0** · MIT · 의존성 0 |
-| **[GrowWise](https://github.com/JDeun/growwise)** | 아이의 기록이 다음 활동으로 이어지는 가족 학습 앱 | 소스 · pre-1.0 · Apache-2.0 |
+| **[Helm](https://github.com/JDeun/Helm)** | 장시간 실행되는 에이전트 워크스페이스를 운영하는 로컬 CLI | `pip install helm-agent-ops` · **v1.0.0** · MIT |
+| **[local_context](https://github.com/JDeun/local_context)** | 직접 사용하던 OpenClaw 환경에서 출발한 위치·시간대 도구. 위치는 로컬에 저장하며 날씨·장소 조회에는 외부 서비스를 선택적으로 이용 | **v0.1.0** · MIT · 핵심 의존성 0 |
+
+### 애플리케이션 · 실험적 도구
+
+| 프로젝트 | 무엇인가 | 상태 |
+|---|---|---|
+| **[GrowWise](https://github.com/JDeun/growwise)** | 아이의 기록이 다음 활동으로 이어지는 가족 학습 앱 | [v0.1.0-alpha.0](https://github.com/JDeun/growwise/releases/tag/v0.1.0-alpha.0) · 서명 없는 사전 릴리스 · Apache-2.0 |
+| **[AudioScoreTool](https://github.com/JDeun/audio-score-tool)** | 음원·악보 이미지를 편집 가능한 악보로 변환 | 소스 · v0.8.0 · 채보 품질 및 서명 배포 검증 전 · Apache-2.0 |
+| **[LangTextFlow](https://github.com/JDeun/LangTextFlow)** | 행사 현장의 실시간 다국어 자막 | 소스 · 현장 검증 전 알파 · Apache-2.0 |
+| **[AgentWearLink](https://github.com/JDeun/AgentWearLink)** | 웨어러블 기기와 기존 에이전트 런타임을 연결하는 Swift 상호운용 계층 | pre-alpha · 실기기 인수 검증 전 · Apache-2.0 |
+| **[kevin-agent-kit](https://github.com/JDeun/kevin-agent-kit)** | 코딩 에이전트의 작업·리뷰·검증을 관리하고 최종 병합은 사람이 결정하는 로컬 도구 | 실험 단계 v0.3.8 · 실제 실행 환경 검증 전 |
 | **[unified-search-mcp-server](https://github.com/JDeun/unified-search-mcp-server)** | 구글 스콜라·웹·유튜브를 한 번에 검색하는 MCP 서버 | 소스 · MIT |
 
 ---
 
 ## 연구
 
-전부 한 가지 발견에서 이어집니다. **모델 자체보다 모델을 감싼 하네스가 결과를 더 크게 좌우할 때가 많습니다.** 어설픈 래퍼를 씌우면 기본 모델을 그냥 호출하는 것보다 오히려 나빠지고, 그 손해는 모델이 좋아진다고 줄어들지 않습니다.
+실행 하네스, 도구 스키마, 컨텍스트가 LLM 시스템의 신뢰성에 미치는 영향을 연구했습니다. 평가한 조건에서는 불완전한 하네스가 기본 모델보다 낮은 성능을 보이기도 했으며, 그 영향은 모델 등급에 따라 단조롭게 변하지 않았습니다.
 
 <!-- papers starts -->
 | 논문 | arXiv | 시점 |
@@ -65,9 +75,13 @@
 - **우수논문상**, 한국통신학회 2025 하계종합학술발표회 — 제1저자, 「AIMI 시스템의 Agentic RAG 적용을 통한 소재 연구 효율성 증대 방안 연구」 (KAILOSLAB × 연세대 신원용 연구실)
 - **채택**, 한국통신학회 2026 하계종합학술발표회 — 제1저자, 「소형 언어 모델의 안정적 운영을 위한 실행 하네스 설계: 비단조 현상 및 형식 골격 붕괴 분석」 (DCP 특별세션)
 
-**진행 중**
+**종료된 연구 프로젝트 — [SchemaRouter](https://github.com/JDeun/SchemaRouter)**
 
-- 로컬 컨텍스트와 컨텍스트 중재 — 에이전트가 서로 경합하는 맥락 소스를 어떻게 정리할 것인가. 모듈([`local_context`](https://github.com/JDeun/local_context))은 공개했고 논문은 아직입니다.
+이종 데이터 소스에서 필드 단위의 도구 선택과 투영을 연구한 프로젝트입니다. [프리프린트](https://arxiv.org/abs/2608.21375), 소스 코드, 릴리스, 실험 기록은 보존하며, 2026년 11월 27일 소프트웨어 개발을 종료했습니다. 후속 실험에서 독립적인 제품 개발을 지속할 만큼의 차별적 효용을 확인하지 못했지만, 이것이 원 논문의 연구 결과를 무효화하는 것은 아닙니다. [최종 연구 회고](https://github.com/JDeun/SchemaRouter/blob/a741088d98b368cac1b890164d182dcd13c354b3/research/agent-driven-ontology-poc/FINAL-RETROSPECTIVE.md)를 참고할 수 있습니다.
+
+**관심 연구 주제**
+
+- 에이전트 실행 신뢰성, 필드 기반 검색, 로컬 컨텍스트 중재.
 
 ---
 
@@ -81,31 +95,11 @@
 
 ## 자세히
 
-위 프로젝트 중 셋을, 왜 그렇게 만들었는지와 함께.
+프로젝트를 관통하는 실용적인 질문이 있습니다. 모델의 출력이 불완전하거나 불확실하거나 틀렸을 때 시스템은 어떻게 동작해야 하는가.
 
-### SchemaRouter — 논문과 라이브러리
+**Helm과 kevin-agent-kit**은 명시적인 실행 경계, 리뷰, 검증 기록을 다룹니다. **local_context**는 직접 사용하던 에이전트 환경에서 분리해 낸 작은 도구입니다. **GrowWise, LangTextFlow, AudioScoreTool**은 불완전한 모델 출력을 사람이 확인하고 수정할 수 있는 기록·자막·악보로 연결합니다. **AgentWearLink**는 웨어러블 연동과 에이전트 런타임을 분리합니다.
 
-SchemaRouter는 RAG·에이전트 앱과 그것이 호출하는 도구 사이에 놓입니다. OpenAPI·MCP·OPTIMADE·Python·플러그인 도구를 하나의 타입 있는 카탈로그로 묶고, 요청에 맞는 실행 경로를 좁혀 고른 뒤, **실행 전과 후 양쪽에서** 계약을 검사합니다. 일반 에이전트 프레임워크도, LLM 프로바이더 계층도, RAG 생성기도 **아닙니다.**
-
-[논문](https://arxiv.org/abs/2608.21375)은 의미 유사도만이 아니라 스키마도 라우팅 문제의 일부라고 주장합니다. 그 주장을 그대로 설치해 쓸 수 있게 만든 것이 이 라이브러리입니다.
-
-- 어댑터 5종 — MCP, OpenAPI, OPTIMADE, Python, 플러그인
-- 생태계 통합 8종 — LangChain, LangGraph, LlamaIndex, Ollama, OpenTelemetry 등
-- 어댑터와 **의사결정 백엔드가 둘 다** 엔트리포인트 플러그인이라, 새 도구 소스나 새 라우팅 전략을 코어 수정 없이 붙일 수 있습니다
-- 승인 콜백, 실행 예산, 증거 요구사항, 바인딩 드리프트 감지
-- `py.typed`, 국영문 문서 사이트
-
-### Helm
-
-**Helm**은 계속 돌아가는 에이전트를 운영하는 계층입니다. 숨은 런타임 동작을 들여다보고 지정할 수 있는 것으로 바꿉니다 — 실행 프로파일, 컨텍스트 하이드레이션, 매니페스트 기반 스킬 정책, 감사 기록, 운영 경계.
-
-### LangTextFlow · GrowWise · AudioScoreTool — 반복되는 한 가지 문제
-
-서로 다른 제품이지만 밑바닥 구조가 같습니다. **불완전한 모델 출력 → 검증된 상태 → 사람의 교정 → 최종 산출물.**
-
-확신이 서기 전에 확정해야 하는 자막. 생성된 요약이 조용히 사실의 출처로 올라서면 안 되는 학습 기록. 사용자가 입력하는 대신 고치는 악보 초안.
-
-셋 다 로컬 우선이고 FastAPI 기반이며 데스크톱으로 패키징됩니다.
+모든 문제에 새로운 프레임워크를 만드는 것보다 실제로 쓸 수 있고 검증할 수 있는 소프트웨어를 만드는 것이 목표입니다.
 
 ---
 
@@ -117,13 +111,11 @@ SchemaRouter는 RAG·에이전트 앱과 그것이 호출하는 도구 사이에
 
 ## 일하는 방식
 
-아래는 모두 위 저장소에서 직접 확인할 수 있습니다.
-
-- **감추지 않기** — Helm은 숨은 런타임 동작을 실행 프로파일·매니페스트 기반 스킬 정책·감사 기록으로 바꿉니다. 돌려보기 전에 읽을 수 있습니다.
-- **권한에는 한계를** — SchemaRouter에서 도구 호출은 승인 콜백과 실행 예산을 들고 다니고, 계약은 실행 전후 양쪽에서 검사됩니다.
-- **원본이 요약보다 먼저** — GrowWise는 Markdown을 사실의 출처로 두고 SQLite를 거기서 다시 만듭니다. AI가 만든 요약이 나머지 전부가 믿는 근거로 올라서지 않습니다.
-- **안 끝난 건 안 끝났다고** — LangTextFlow와 AudioScoreTool은 각자의 첫 화면에 미출시라고 적어두었습니다. 서명되지 않은 CI 산출물은 배포된 제품이 아니고, 그걸 제품이라 부르는 대가가 기다리는 것보다 큽니다.
-- **실패에서 나온 연구** — 하네스 논문 두 편은 제가 운영하던 시스템에서 어설픈 래퍼가 계속 맨 모델에 지는 것을 보고 썼습니다.
+- **감추지 않기** — 실행 정책, 권한 경계, 검증 근거를 확인할 수 있게 만듭니다.
+- **원본이 요약보다 먼저** — 원본 기록과 모델의 해석을 구분하고 사람이 수정할 수 있게 합니다.
+- **확장보다 실사용** — 기존 기술과 작게 동작하는 해결책을 우선하며, 구체적인 필요가 있을 때만 확장합니다.
+- **안 끝난 건 안 끝났다고** — 자동 테스트, 실제 환경 검증, 공개 릴리스를 구분합니다.
+- **실패에서도 배우기** — 부정적 실험 결과를 보존하고 추가 투자의 근거가 부족하면 개발을 종료합니다.
 
 ---
 

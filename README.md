@@ -36,21 +36,31 @@ I came to AI systems from Korean literature, and I still think the interesting p
 
 ## Open Source
 
+I build tools around problems I encounter in my own work and daily life. The projects below are at different stages; my focus is on finishing their core workflows, validating them in real use, and keeping their scope manageable.
+
+### Released tools
+
 | Project | What it is | Status |
 |---|---|---|
-| **[SchemaRouter](https://github.com/JDeun/SchemaRouter)** | Typed routing and execution across OpenAPI, MCP, OPTIMADE, and Python tools | `pip install schemarouter` · **v0.14.0** · MIT · [docs](https://jdeun.github.io/SchemaRouter/) |
-| **[Helm](https://github.com/JDeun/Helm)** | Operations CLI for long-running agent workspaces | `pip install helm-agent-ops` · **v1.0.0** · MIT |
-| **[AudioScoreTool](https://github.com/JDeun/audio-score-tool)** | Audio and score images into editable sheet music | source · v0.8.0, before signed release · Apache-2.0 |
+| **[Helm](https://github.com/JDeun/Helm)** | Local operations CLI for long-running agent workspaces | `pip install helm-agent-ops` · **v1.0.0** · MIT |
+| **[local_context](https://github.com/JDeun/local_context)** | Location and timezone context for agents, built from my own OpenClaw setup; local storage with optional external weather and place lookups | **v0.1.0** · MIT · zero core dependencies |
+
+### Applications and experimental tools
+
+| Project | What it is | Status |
+|---|---|---|
+| **[GrowWise](https://github.com/JDeun/growwise)** | Family learning app that connects a child's records to the next activity | [v0.1.0-alpha.0](https://github.com/JDeun/growwise/releases/tag/v0.1.0-alpha.0) · unsigned prerelease · Apache-2.0 |
+| **[AudioScoreTool](https://github.com/JDeun/audio-score-tool)** | Audio and score images into editable sheet music | source · v0.8.0 · transcription quality and signed release pending · Apache-2.0 |
 | **[LangTextFlow](https://github.com/JDeun/LangTextFlow)** | Realtime multilingual captions for live events | source · pre-field alpha · Apache-2.0 |
-| **[local_context](https://github.com/JDeun/local_context)** | Place, time, and weather for agents — on your own mesh, not a cloud | **v0.1.0** · MIT · zero dependencies |
-| **[GrowWise](https://github.com/JDeun/growwise)** | Family learning app with persistent per-child context | source · pre-1.0 · Apache-2.0 |
+| **[AgentWearLink](https://github.com/JDeun/AgentWearLink)** | Connect wearable devices to existing agent runtimes through a Swift interoperability layer | pre-alpha · physical-device acceptance pending · Apache-2.0 |
+| **[kevin-agent-kit](https://github.com/JDeun/kevin-agent-kit)** | Local coding-agent coordination, review and candidate verification with human-controlled merging | experimental v0.3.8 · live-environment validation pending |
 | **[unified-search-mcp-server](https://github.com/JDeun/unified-search-mcp-server)** | One MCP server across Google Scholar, web, and YouTube | source · MIT |
 
 ---
 
 ## Research
 
-One finding runs through all of it: **the harness around a model often matters more than the model.** An incomplete wrapper can score worse than calling the base model directly, and that penalty does not shrink as the model gets better.
+My research examines how execution harnesses, tool schemas, and context affect the reliability of LLM systems. In the evaluated settings, incomplete harnesses sometimes performed worse than the base model, and the effects were not monotonic across model tiers.
 
 <!-- papers starts -->
 | Paper | arXiv | Date |
@@ -65,9 +75,13 @@ One finding runs through all of it: **the harness around a model often matters m
 - **Outstanding Paper Award (우수논문상)**, KICS Summer 2025 — first author, *"Improving Materials Research Efficiency through Agentic RAG in the AIMI System"* (KAILOSLAB × Yonsei Shin Won-yong Lab)
 - **Accepted**, KICS Summer 2026 — first author, *"Execution Harness Design for Stable Operation of Small Language Models: Non-Monotonicity and Formal Skeleton Collapse"* (DCP special session)
 
-**In progress**
+**Archived research project — [SchemaRouter](https://github.com/JDeun/SchemaRouter)**
 
-- Local context and context arbitration — how agents should resolve competing context sources. The module ([`local_context`](https://github.com/JDeun/local_context)) is published; the paper is not yet.
+SchemaRouter explored field-aware tool selection and projection across heterogeneous sources. The [preprint](https://arxiv.org/abs/2608.21375), source code, releases, and experimental records remain available. Active software development ended on November 27, 2026. Follow-up experiments did not establish sufficient differentiated utility to justify continued standalone development; they do not invalidate the original paper. See the [final research retrospective](https://github.com/JDeun/SchemaRouter/blob/a741088d98b368cac1b890164d182dcd13c354b3/research/agent-driven-ontology-poc/FINAL-RETROSPECTIVE.md).
+
+**Research interests**
+
+- Agent execution reliability, field-aware retrieval, and local context arbitration.
 
 ---
 
@@ -81,31 +95,11 @@ One finding runs through all of it: **the harness around a model often matters m
 
 ## In Depth
 
-Three of the projects above, and why they are built the way they are.
+The projects share a practical concern: what should happen when model output is incomplete, uncertain, or wrong?
 
-### SchemaRouter — paper and library
+**Helm and kevin-agent-kit** explore explicit execution boundaries, review, and durable evidence. **local_context** is a small utility extracted from my own agent workflow. **GrowWise, LangTextFlow, and AudioScoreTool** turn imperfect model output into records, captions, or scores that people can inspect and correct. **AgentWearLink** keeps wearable integration separate from the agent runtime.
 
-SchemaRouter sits between a RAG or agent application and the tools it calls. It normalizes OpenAPI, MCP, OPTIMADE, Python, and plugin-defined tools into one typed catalog, picks a bounded route for the request, and checks the contract **both before and after** execution. It is deliberately **not** a general agent framework, an LLM provider layer, or a RAG generator.
-
-The [paper](https://arxiv.org/abs/2608.21375) argues that schemas belong in the routing problem, not just semantic similarity. The library is that argument, installable:
-
-- 5 adapters — MCP, OpenAPI, OPTIMADE, Python, plugins
-- 8 ecosystem integrations — LangChain, LangGraph, LlamaIndex, Ollama, OpenTelemetry, and others
-- adapters **and** decision backends are both entry-point plugins, so new tool sources or routing strategies need no core changes
-- approval callbacks, execution budgets, evidence requirements, binding-drift detection
-- `py.typed`, bilingual docs site
-
-### Helm
-
-**Helm** is an operations layer for agents that stay running. It replaces hidden runtime behavior with things you can inspect and set: execution profiles, context hydration, manifest-based skill policy, audit trails, and operational boundaries.
-
-### LangTextFlow, GrowWise, AudioScoreTool — one recurring problem
-
-Three different products with the same shape underneath: **imperfect model output → validated state → human correction → final artifact.**
-
-Captions that must commit before they are certain. A learning record where a generated summary must never quietly become the source of truth. A score draft the user corrects rather than enters.
-
-All three are local-first, FastAPI-based, and packaged for desktop.
+The goal is useful, verifiable software rather than a new framework for every problem.
 
 ---
 
@@ -117,13 +111,11 @@ Much of my production work cannot be published as a public repository. It has in
 
 ## How I Work
 
-Each of these is checkable in the repositories above.
-
-- **Explicit over magical** — Helm turns hidden runtime behavior into execution profiles, manifest-based skill policy, and audit trails you can read before anything runs.
-- **Bounded authority** — in SchemaRouter a tool call carries an approval callback, an execution budget, and a contract verified on both sides of execution.
-- **Raw record over derived memory** — GrowWise keeps Markdown authoritative and rebuilds its SQLite projections from it, so an AI summary never becomes the thing everything else trusts.
-- **Say what is not finished** — LangTextFlow and AudioScoreTool label themselves pre-release on their own front pages. An unsigned CI artifact is not a shipped product, and calling it one costs more than waiting.
-- **Research from failure modes** — the two harness papers exist because an incomplete wrapper kept losing to the bare model in systems I was running.
+- **Explicit over magical** — make execution policies, authority boundaries, and evidence inspectable.
+- **Preserve the source** — distinguish original records from model-generated interpretations and keep human correction possible.
+- **Use before expanding** — prefer existing components and a small working solution; extend only when a concrete need remains.
+- **Say what is not finished** — distinguish automated tests, real-world acceptance, and public release.
+- **Learn from negative results** — preserve experimental evidence and stop work when further investment is not justified.
 
 ---
 
