@@ -34,6 +34,14 @@ I came to AI systems from Korean literature, and I still think the interesting p
 
 ---
 
+## Selected Work
+
+- **Applied Agentic RAG:** I work on retrieval, orchestration, and document-to-structured-data pipelines for materials R&D at KAILOSLAB. See the [KICS 2025 award record](https://conf.kics.or.kr/2025f/supportInform) for our AIMI paper.
+- **LLM reliability research:** I study how tool selection, field projection, and execution harnesses affect downstream answers. [Research evidence](docs/research-evidence.md) includes conference records and version-specific citations.
+- **Local AI engineering:** I build [Helm](https://github.com/JDeun/Helm) for long-running agent workspaces and run the [GB10 LLM Lab](https://github.com/JDeun/gb10-llm-lab) to compare local inference configurations on the same machine.
+
+---
+
 ## Open Source
 
 I build tools around problems I encounter in my own work and daily life. The projects below are at different stages; my focus is on finishing their core workflows, validating them in real use, and keeping their scope manageable.
@@ -78,6 +86,10 @@ My research examines how execution harnesses, tool schemas, and context affect t
 **Archived research project — [SchemaRouter](https://github.com/JDeun/SchemaRouter)**
 
 SchemaRouter explored field-aware tool selection and projection across heterogeneous sources. The [preprint](https://arxiv.org/abs/2608.21375), source code, releases, and experimental records remain available. Active software development ended on November 27, 2026. Follow-up experiments did not establish sufficient differentiated utility to justify continued standalone development; they do not invalidate the original paper. See the [final research retrospective](https://github.com/JDeun/SchemaRouter/blob/a741088d98b368cac1b890164d182dcd13c354b3/research/agent-driven-ontology-poc/FINAL-RETROSPECTIVE.md).
+
+**External discussion.** The [arXiv scoping review (v2, §3.4)](https://arxiv.org/html/2609.39989v2#S3.SS4) cites SchemaRouter as a case where better field F1 coincided with lower answer accuracy. It discusses the reported experiment; it does not independently reproduce it. [Citation history](docs/research-evidence.md#schemarouter--external-discussion).
+
+**Ongoing research.** [Relational Tool Memory](https://github.com/JDeun/relational-tool-memory) explores how agents can generalize tool-use experience and revise it when evidence changes. Mathematical design and reference checks are underway; model training and utility evaluation have not started.
 
 **Research interests**
 
