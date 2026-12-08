@@ -17,6 +17,20 @@ Original preprint: [SchemaRouter: Field-Aware Tool Routing for Efficient Heterog
 
 이 수치는 원 논문의 특정 실험 조건에서 나온 결과입니다. 필드 선택 지표가 좋아져도 최종 답변이 좋아지지 않을 수 있음을 보여주는 사례로 논의됐습니다. 외부 저자가 새 실험으로 검증한 수치는 아닙니다.
 
+## Harness sensitivity / External discussion
+
+Original preprint: [It's Not the Capability: Harness Sensitivity Is Non-Monotone Across LLM Agent Tiers](https://arxiv.org/abs/2605.26731), Yong-eun Cho.
+
+| Source | Where to look | What it establishes |
+| --- | --- | --- |
+| May et al., [Evaluating Agents Across Runtime Contracts: When Mismatch Costs Efficiency or Quality](https://arxiv.org/html/2603.01209v3#S2) | arXiv v3, §§1–2 and references | Cites the study as evidence that measured performance depends on harness configuration. Its own experiment evaluates transfer between runtimes. |
+| Xu et al., [More Programs or More Rolls? Separating Coverage from Specialization in LLM Harnesses](https://arxiv.org/html/2609.35873v1#S2) | arXiv v1, §2 and references | Cites sensitivity across models to motivate task-dependent harness selection. Its experiments hold the target model fixed. |
+| Lee et al., [Who Wrote the Final Decision? Auditing Decision Provenance in Small Language Model Agents](https://neurips.cc/media/neurips-2026/Slides/171207.pdf#page=3) | §2 (PDF p. 3), references (PDF p. 7) | Cites the study for non-monotonic harness sensitivity. The citing paper is listed in the [non-archival NeurIPS 2026 SLMs for Agentic Systems workshop](https://slmw2026.github.io/accepted-papers/), not the main track. |
+
+These are citations of the May harness study. None independently reproduces its HEAT-24 experiment.
+
+세 문헌 모두 5월 하네스 연구를 인용했습니다. 원 연구의 HEAT-24 실험을 독립 재현한 문헌은 아닙니다.
+
 ## Conference work / 학회 연구
 
 | Year | Work | Public record |
