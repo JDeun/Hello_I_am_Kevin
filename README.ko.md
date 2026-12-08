@@ -34,6 +34,14 @@
 
 ---
 
+## 대표 작업
+
+- **소재 연구용 에이전틱 RAG:** 카이로스랩에서 소재 연구를 위한 검색·에이전트 실행 흐름과 문서 구조화 파이프라인을 개발합니다. AIMI 연구의 [한국통신학회 2025 우수논문상 기록](https://conf.kics.or.kr/2025f/supportInform)을 확인할 수 있습니다.
+- **LLM 시스템 신뢰성 연구:** 도구 선택, 필드 투영, 실행 하네스가 최종 답변에 어떤 영향을 주는지 연구합니다. 학회 기록과 버전별 인용은 [연구 근거 모음](docs/research-evidence.md)에 정리했습니다.
+- **로컬 AI 개발:** 장시간 실행하는 에이전트 작업공간용 [Helm](https://github.com/JDeun/Helm)을 개발하고, [GB10 LLM Lab](https://github.com/JDeun/gb10-llm-lab)에서 같은 장비로 로컬 추론 구성을 비교합니다.
+
+---
+
 ## 오픈소스
 
 실무와 일상에서 마주한 문제를 해결하는 도구를 만듭니다. 프로젝트마다 개발 단계가 다릅니다. 앞으로는 기능 확장보다 핵심 사용 흐름의 완성, 실제 사용 환경에서의 검증, 감당할 수 있는 개발 범위에 집중합니다.
@@ -78,6 +86,10 @@
 **종료된 연구 프로젝트 — [SchemaRouter](https://github.com/JDeun/SchemaRouter)**
 
 이종 데이터 소스에서 필드 단위의 도구 선택과 투영을 연구한 프로젝트입니다. [프리프린트](https://arxiv.org/abs/2608.21375), 소스 코드, 릴리스, 실험 기록은 보존하며, 2026년 11월 27일 소프트웨어 개발을 종료했습니다. 후속 실험에서 독립적인 제품 개발을 지속할 만큼의 차별적 효용을 확인하지 못했지만, 이것이 원 논문의 연구 결과를 무효화하는 것은 아닙니다. [최종 연구 회고](https://github.com/JDeun/SchemaRouter/blob/a741088d98b368cac1b890164d182dcd13c354b3/research/agent-driven-ontology-poc/FINAL-RETROSPECTIVE.md)를 참고할 수 있습니다.
+
+**외부 문헌에서의 인용.** [arXiv 범위 문헌고찰(v2, §3.4)](https://arxiv.org/html/2609.39989v2#S3.SS4)은 SchemaRouter를 필드 F1이 높아졌지만 답변 정확도는 낮아진 사례로 인용합니다. 원 논문이 보고한 결과를 논의한 것이며 독립 재현은 아닙니다. [버전별 인용 기록](docs/research-evidence.md#schemarouter--external-discussion).
+
+**진행 중인 연구.** [Relational Tool Memory](https://github.com/JDeun/relational-tool-memory)는 에이전트가 도구 사용 경험을 일반화하고, 근거가 바뀌면 그 기억을 수정하는 방법을 연구합니다. 수학 설계와 참조 검증 단계이며 모델 학습과 효용 평가는 시작하지 않았습니다.
 
 **관심 연구 주제**
 
