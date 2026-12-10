@@ -89,7 +89,7 @@
 
 **외부 문헌에서의 인용.** [arXiv 범위 문헌고찰(v2, §3.4)](https://arxiv.org/html/2609.39989v2#S3.SS4)은 SchemaRouter를 필드 F1이 높아졌지만 답변 정확도는 낮아진 사례로 인용합니다. 원 논문이 보고한 결과를 논의한 것이며 독립 재현은 아닙니다. [버전별 인용 기록](docs/research-evidence.md#schemarouter--external-discussion).
 
-**진행 중인 연구.** [Relational Tool Memory](https://github.com/JDeun/relational-tool-memory)는 에이전트가 도구 사용 경험을 일반화하고, 근거가 바뀌면 그 기억을 수정하는 방법을 연구합니다. 수학 설계와 참조 검증 단계이며 모델 학습과 효용 평가는 시작하지 않았습니다.
+**진행 중인 연구.** [Relational Tool Memory](https://github.com/JDeun/relational-tool-memory)는 에이전트가 도구 사용 경험을 일반화하고, 근거가 바뀌면 그 기억을 수정하는 방법을 연구합니다. 설계 v1.0이 동결됐고 로컬 검증을 마쳤으며, M4 평가(v1.1)까지 완료해 실험 132건을 기록했습니다. Qwen3.5 실디코더와 매칭 텍스트 LoRA 대조군 비교도 마쳤고, 다음 관문은 GB10 CUDA 검증입니다. 논문은 2027년 arXiv 투고를 목표로 합니다.
 
 **관심 연구 주제**
 
