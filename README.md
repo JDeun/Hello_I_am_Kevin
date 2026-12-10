@@ -89,7 +89,7 @@ SchemaRouter explored field-aware tool selection and projection across heterogen
 
 **External discussion.** The [arXiv scoping review (v2, §3.4)](https://arxiv.org/html/2609.39989v2#S3.SS4) cites SchemaRouter as a case where better field F1 coincided with lower answer accuracy. It discusses the reported experiment; it does not independently reproduce it. [Citation history](docs/research-evidence.md#schemarouter--external-discussion).
 
-**Ongoing research.** [Relational Tool Memory](https://github.com/JDeun/relational-tool-memory) explores how agents can generalize tool-use experience and revise it when evidence changes. Mathematical design and reference checks are underway; model training and utility evaluation have not started.
+**Ongoing research.** [Relational Tool Memory](https://github.com/JDeun/relational-tool-memory) explores how agents can generalize tool-use experience and revise it when evidence changes. Design v1.0 is frozen, local verification is complete, and the M4 evaluation (v1.1) is done, with 132 experiments recorded — including a Qwen3.5 physical-decoder comparison against matched text-LoRA controls. The next gate is GB10 CUDA verification; the paper target is arXiv (2027).
 
 **Research interests**
 
