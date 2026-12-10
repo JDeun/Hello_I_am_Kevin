@@ -31,6 +31,16 @@ These are citations of the May harness study. None independently reproduces its 
 
 세 문헌 모두 5월 하네스 연구를 인용했습니다. 원 연구의 HEAT-24 실험을 독립 재현한 문헌은 아닙니다.
 
+## Small-model harness stability / External discussion
+
+Original preprint (12 May 2026): [It's Not the Size: Harness Design Determines Operational Stability in Small Language Models](https://arxiv.org/abs/2605.12129), Yong-eun Cho.
+
+| Source | Where to look | What it establishes |
+| --- | --- | --- |
+| Wang and Huang, [Harness Leverage Across Model Size: A Ladder of Five Local Agent Harnesses from 0.75B to 4.7B](https://arxiv.org/html/2611.21407v1#S2) | arXiv v1 (16 November 2026), §2, “Harness and scaffold effects,” and references | Cites the finding that a minimal harness sometimes underperformed raw prompting. Their own study compares five agent harnesses on 18 artifact-producing tasks; it does not replicate Cho’s 24-task experiment. |
+
+5월 12일 연구의 결과를 관련 연구로 인용한 사례입니다. 원 실험의 독립 재현은 아닙니다.
+
 ## Conference work / 학회 연구
 
 | Year | Work | Public record |
