@@ -26,10 +26,11 @@ Original preprint: [It's Not the Capability: Harness Sensitivity Is Non-Monotone
 | May et al., [Evaluating Agents Across Runtime Contracts: When Mismatch Costs Efficiency or Quality](https://arxiv.org/html/2603.01209v3#S2) | arXiv v3, §§1–2 and references | Cites the study as evidence that measured performance depends on harness configuration. Its own experiment evaluates transfer between runtimes. |
 | Xu et al., [More Programs or More Rolls? Separating Coverage from Specialization in LLM Harnesses](https://arxiv.org/html/2609.35873v1#S2) | arXiv v1, §2 and references | Cites sensitivity across models to motivate task-dependent harness selection. Its experiments hold the target model fixed. |
 | Lee et al., [Who Wrote the Final Decision? Auditing Decision Provenance in Small Language Model Agents](https://neurips.cc/media/neurips-2026/Slides/171207.pdf#page=3) | §2 (PDF p. 3), references (PDF p. 7) | Cites the study for non-monotonic harness sensitivity. The citing paper is listed in the [non-archival NeurIPS 2026 SLMs for Agentic Systems workshop](https://slmw2026.github.io/accepted-papers/), not the main track. |
+| Zichuan Xu et al., [ToolBottleneckBench: Measuring Tool-Agent Performance under Controlled Pressures and Fixed Harness Budgets](https://arxiv.org/html/2610.21098v1#S2) | arXiv v1 (15 October 2026), §2, “Harness effects,” and references | Cites the finding that a harness change can help one model and hurt another. Its own experiments use a separate benchmark of synthetic enterprise tasks. |
 
 These are citations of the May harness study. None independently reproduces its HEAT-24 experiment.
 
-세 문헌 모두 5월 하네스 연구를 인용했습니다. 원 연구의 HEAT-24 실험을 독립 재현한 문헌은 아닙니다.
+위 문헌들은 5월 26일 하네스 연구를 인용했습니다. 원 연구의 HEAT-24 실험을 독립 재현한 문헌은 아닙니다.
 
 ## Small-model harness stability / External discussion
 
