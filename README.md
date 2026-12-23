@@ -63,6 +63,7 @@ I build tools around problems I encounter in my own work and daily life. The pro
 | **[AgentWearLink](https://github.com/JDeun/AgentWearLink)** | Connect wearable devices to existing agent runtimes through a Swift interoperability layer | pre-alpha · physical-device acceptance pending · Apache-2.0 |
 | **[kevin-agent-kit](https://github.com/JDeun/kevin-agent-kit)** | Local coding-agent coordination, review and candidate verification with human-controlled merging | experimental v0.3.8 · live-environment validation pending |
 | **[unified-search-mcp-server](https://github.com/JDeun/unified-search-mcp-server)** | One MCP server across Google Scholar, web, and YouTube | source · MIT |
+| **[SchemaRouter](https://github.com/JDeun/SchemaRouter)** | Field-aware tool routing library from the paper below, published on PyPI (0.17.0) | archived Nov 2026 · MIT |
 
 ---
 
@@ -87,7 +88,7 @@ My research examines how execution harnesses, tool schemas, and context affect t
 
 SchemaRouter explored field-aware tool selection and projection across heterogeneous sources. The [preprint](https://arxiv.org/abs/2608.21375), source code, releases, and experimental records remain available. Active software development ended on November 27, 2026. Follow-up experiments did not establish sufficient differentiated utility to justify continued standalone development; they do not invalidate the original paper. See the [final research retrospective](https://github.com/JDeun/SchemaRouter/blob/a741088d98b368cac1b890164d182dcd13c354b3/research/agent-driven-ontology-poc/FINAL-RETROSPECTIVE.md).
 
-**External discussion.** The [arXiv scoping review (v2, §3.4)](https://arxiv.org/html/2609.39989v2#S3.SS4) cites SchemaRouter as a case where better field F1 coincided with lower answer accuracy. It discusses the reported experiment; it does not independently reproduce it. [Citation history](docs/research-evidence.md#schemarouter--external-discussion).
+**External discussion.** Six external works currently cite these papers; none independently reproduces the original experiments. The [arXiv scoping review (v2, §3.4)](https://arxiv.org/html/2609.39989v2#S3.SS4) cites SchemaRouter as a case where better field F1 coincided with lower answer accuracy. The harness-sensitivity study is cited by [May et al.](https://arxiv.org/html/2603.01209v3#S2), [Xu et al.](https://arxiv.org/html/2609.35873v1#S2), [Lee et al.](https://neurips.cc/media/neurips-2026/Slides/171207.pdf#page=3) (NeurIPS 2026 SLMs workshop), and [ToolBottleneckBench](https://arxiv.org/html/2610.21098v1#S2); the small-model stability study is cited by [Wang and Huang](https://arxiv.org/html/2611.21407v1#S2). Version, section, and what each citation actually discusses are recorded in the [citation log](docs/research-evidence.md).
 
 **Ongoing research.** [Relational Tool Memory](https://github.com/JDeun/relational-tool-memory) explores how agents can generalize tool-use experience and revise it when evidence changes. Design v1.0 is frozen, local verification is complete, and the M4 evaluation (v1.1) is done, with 132 experiments recorded — including a Qwen3.5 physical-decoder comparison against matched text-LoRA controls. The next gate is GB10 CUDA verification; the paper target is arXiv (2027).
 
@@ -102,6 +103,13 @@ SchemaRouter explored field-aware tool selection and projection across heterogen
 - **Sungkyunkwan University** — industry mentor, *Next-Generation Semiconductor Capstone Design* (three semesters); RAG course material for the industry–academia course.
 - **Daelim University** — faculty seminar on building with generative AI.
 - **Hanyang Women's University × KAILOSLAB** — teaching assistant, Intel AI program.
+
+---
+
+## Recognition & Exhibitions
+
+- **ITU AI for Good** — KAILOSLAB's AIMI listed as Use Case 11 in the *"Innovate for Impact" Interim Report 2026*; presented the use case online in English (July 2026).
+- **International exhibitions** — demonstrated AIMI and supported booth operations at Smart City Expo World Congress 2025 (Barcelona, Seoul Pavilion), PATINEX 2026 (gold booth), and nano tech, the 26th International Nanotechnology Exhibition & Conference (Tokyo Big Sight, December 2026).
 
 ---
 
@@ -130,6 +138,11 @@ Much of my production work cannot be published as a public repository. It has in
 - **Learn from negative results** — preserve experimental evidence and stop work when further investment is not justified.
 
 ---
+
+## Background
+
+- **2025–present** — KAILOSLAB, agent/RAG engineering for the AIMI materials AI platform (joined as contractor in Oct 2024, building AI data-construction tools for an NIA project; converted to full-time Jan 2025).
+- **Education** — B.A., Korean Language & Literature and Cultural Contents (double major), Hoseo University (2017).
 
 ## Contact
 

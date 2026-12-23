@@ -63,6 +63,7 @@
 | **[AgentWearLink](https://github.com/JDeun/AgentWearLink)** | 웨어러블 기기와 기존 에이전트 런타임을 연결하는 Swift 상호운용 계층 | pre-alpha · 실기기 인수 검증 전 · Apache-2.0 |
 | **[kevin-agent-kit](https://github.com/JDeun/kevin-agent-kit)** | 코딩 에이전트의 작업·리뷰·검증을 관리하고 최종 병합은 사람이 결정하는 로컬 도구 | 실험 단계 v0.3.8 · 실제 실행 환경 검증 전 |
 | **[unified-search-mcp-server](https://github.com/JDeun/unified-search-mcp-server)** | 구글 스콜라·웹·유튜브를 한 번에 검색하는 MCP 서버 | 소스 · MIT |
+| **[SchemaRouter](https://github.com/JDeun/SchemaRouter)** | 아래 논문의 설계를 구현해 PyPI에 배포한(0.17.0) 필드 인식 도구 라우팅 라이브러리 | 2026년 11월 아카이브 · MIT |
 
 ---
 
@@ -87,7 +88,7 @@
 
 이종 데이터 소스에서 필드 단위의 도구 선택과 투영을 연구한 프로젝트입니다. [프리프린트](https://arxiv.org/abs/2608.21375), 소스 코드, 릴리스, 실험 기록은 보존하며, 2026년 11월 27일 소프트웨어 개발을 종료했습니다. 후속 실험에서 독립적인 제품 개발을 지속할 만큼의 차별적 효용을 확인하지 못했지만, 이것이 원 논문의 연구 결과를 무효화하는 것은 아닙니다. [최종 연구 회고](https://github.com/JDeun/SchemaRouter/blob/a741088d98b368cac1b890164d182dcd13c354b3/research/agent-driven-ontology-poc/FINAL-RETROSPECTIVE.md)를 참고할 수 있습니다.
 
-**외부 문헌에서의 인용.** [arXiv 범위 문헌고찰(v2, §3.4)](https://arxiv.org/html/2609.39989v2#S3.SS4)은 SchemaRouter를 필드 F1이 높아졌지만 답변 정확도는 낮아진 사례로 인용합니다. 원 논문이 보고한 결과를 논의한 것이며 독립 재현은 아닙니다. [버전별 인용 기록](docs/research-evidence.md#schemarouter--external-discussion).
+**외부 문헌에서의 인용.** 현재 외부 문헌 6건이 이 논문들을 인용하고 있으며, 어느 것도 원 실험의 독립 재현은 아닙니다. [arXiv 범위 문헌고찰(v2, §3.4)](https://arxiv.org/html/2609.39989v2#S3.SS4)은 SchemaRouter를 필드 F1이 높아졌지만 답변 정확도는 낮아진 사례로 인용합니다. 하네스 민감도 연구는 [May et al.](https://arxiv.org/html/2603.01209v3#S2), [Xu et al.](https://arxiv.org/html/2609.35873v1#S2), [Lee et al.](https://neurips.cc/media/neurips-2026/Slides/171207.pdf#page=3)(NeurIPS 2026 SLMs 워크숍), [ToolBottleneckBench](https://arxiv.org/html/2610.21098v1#S2)가, 소형 모델 안정성 연구는 [Wang and Huang](https://arxiv.org/html/2611.21407v1#S2)가 인용했습니다. 문헌 버전·절·실제로 논의된 내용은 [인용 기록](docs/research-evidence.md)에 정리했습니다.
 
 **진행 중인 연구.** [Relational Tool Memory](https://github.com/JDeun/relational-tool-memory)는 에이전트가 도구 사용 경험을 일반화하고, 근거가 바뀌면 그 기억을 수정하는 방법을 연구합니다. 설계 v1.0이 동결됐고 로컬 검증을 마쳤으며, M4 평가(v1.1)까지 완료해 실험 132건을 기록했습니다. Qwen3.5 실디코더와 매칭 텍스트 LoRA 대조군 비교도 마쳤고, 다음 관문은 GB10 CUDA 검증입니다. 논문은 2027년 arXiv 투고를 목표로 합니다.
 
@@ -102,6 +103,13 @@
 - **성균관대학교** — 「차세대반도체종합설계」 업체멘토(3학기), 산학협력 수업 RAG 교재 제작.
 - **대림대학교** — 교원 대상 생성형 AI 활용 특강.
 - **한양여자대학교 × KAILOSLAB** — Intel AI 교육 조교.
+
+---
+
+## 대외 인정 · 전시
+
+- **ITU AI for Good** — 카이로스랩 AIMI가 *"Innovate for Impact" Interim Report 2026*의 Use Case 11로 등재됐고, 온라인 영어 발표를 담당했습니다(2026년 7월).
+- **국제 전시** — Smart City Expo World Congress 2025(바르셀로나 서울관), PATINEX 2026(골드부스), nano tech 제26회 국제나노테크놀로지종합전·기술회의(도쿄 빅사이트, 2026년 12월)에서 AIMI 시연과 부스 운영을 맡았습니다.
 
 ---
 
@@ -130,6 +138,11 @@
 - **실패에서도 배우기** — 부정적 실험 결과를 보존하고 추가 투자의 근거가 부족하면 개발을 종료합니다.
 
 ---
+
+## 배경
+
+- **2025–현재** — 카이로스랩에서 소재 AI 플랫폼 AIMI의 에이전트·RAG를 담당합니다(2024년 10월 계약직으로 합류해 NIA AI 데이터 구축 도구를 개발했고, 2025년 1월 정규직으로 전환했습니다).
+- **학력** — 호서대학교 국어국문학과·문화콘텐츠학과 복수전공 졸업(2017).
 
 ## 연락
 
