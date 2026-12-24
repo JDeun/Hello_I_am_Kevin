@@ -42,12 +42,20 @@ Original preprint (12 May 2026): [It's Not the Size: Harness Design Determines O
 
 5월 12일 연구의 결과를 관련 연구로 인용한 사례입니다. 원 실험의 독립 재현은 아닙니다.
 
+**Bibliographic reference only / 참고문헌 등재:** Alex Dantart (Humanizing Internet), [Skill Collapse: Degradation of skill routing in LLM agents as the library grows](https://humanizinginternet.com/pdfs/Skill_collapse_en.pdf#page=16), PDF p. 16, reference 12, lists arXiv:2605.12129. This is a public author-hosted report ([organization’s report listing](https://humanizinginternet.com/)), with no dated version specified; verified 24 December 2026. In-text discussion, peer-review status and independent replication have not been verified.
+
 ## Conference work / 학회 연구
 
 | Year | Work | Public record |
 | --- | --- | --- |
 | 2025 | 「AIMI 시스템의 Agentic RAG 적용을 통한 소재 연구 효율성 증대 방안 연구」 · first author / 제1저자 | [KICS Summer Conference Outstanding Paper Award / 한국통신학회 하계 우수논문상](https://conf.kics.or.kr/2025f/supportInform) · [Proceedings / 논문집](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12360754) |
 | 2026 | 「소형 언어 모델의 안정적 운영을 위한 실행 하네스 설계: 비단조 현상 및 형식 골격 붕괴 분석」 · first author / 제1저자 | [KICS Summer Conference program / 하계 학술발표회 프로그램, 25A-1](https://conf.kics.or.kr/2026s/downloadProgram?type=program#page=100) |
+| 2027 (scheduled / 발표 예정) | 「반도체 배선용 저비저항 합금 연구를 위한 온톨로지 기반 RAG 프레임워크 개발」 · coauthor / 공동저자 | [34th Korean Conference on Semiconductors / 제34회 한국반도체학술대회 공식 프로그램](https://www.kcsconference.org/2027/program.html), Final Program, undergraduate poster SP-285, 26 January 2027, 16:00–18:00 KST; listed as 조용은 (KAILOS LAB Co. Ltd.) |
+| 2027 (scheduled / 발표 예정) | 「반도체 배선용 저비저항 합금 연구를 위한 온톨로지 기반 RAG 지식 데이터베이스 구축」 · coauthor / 공동저자 | [Official KCS 2027 program / 공식 프로그램](https://www.kcsconference.org/2027/program.html), Final Program, undergraduate poster SP-295, 26 January 2027, 16:00–18:00 KST; listed as 조용은 (KAILOS LAB Co. Ltd.) |
+
+The KCS 2027 entries verify the official program listing and coauthorship as of 24 December 2026, not completed presentations, proceedings publication or first authorship.
+
+KCS 2027 두 건은 공식 프로그램에서 공동저자 및 발표 예정임을 확인한 기록입니다. 실제 발표 완료나 논문집 출판, 제1저자 실적을 뜻하지 않습니다.
 
 ## Updating this log / 업데이트 기준
 
