@@ -24,6 +24,9 @@
     <a href="https://github.com/sponsors/JDeun" target="_blank">
       <img src="https://img.shields.io/badge/Sponsor-14b8a6?style=for-the-badge&labelColor=0f172a&logo=githubsponsors&logoColor=white" alt="Sponsor" />
     </a>
+    <a href="https://buymeacoffee.com/jdmeekboij" target="_blank">
+      <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-14b8a6?style=for-the-badge&labelColor=0f172a&logo=buymeacoffee&logoColor=white" alt="Buy Me a Coffee" />
+    </a>
   </p>
   <p><strong>English</strong> · <a href="README.ko.md">한국어</a></p>
 </div>
