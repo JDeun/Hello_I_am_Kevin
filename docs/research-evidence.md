@@ -49,6 +49,9 @@ Original preprint (12 May 2026): [It's Not the Size: Harness Design Determines O
 | Year | Work | Public record |
 | --- | --- | --- |
 | 2025 | 「AIMI 시스템의 Agentic RAG 적용을 통한 소재 연구 효율성 증대 방안 연구」 · first author / 제1저자 | [KICS Summer Conference Outstanding Paper Award / 한국통신학회 하계 우수논문상](https://conf.kics.or.kr/2025f/supportInform) · [Proceedings / 논문집](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12360754) |
+| 2025 | 「AIMI 플랫폼: 신소재 조성–공정–물성 추론을 위한 LLM 기반 RAG–SHAP 통합 아키텍처 설계」 · coauthor / 공동저자 | [KICS Summer Conference official program / 하계 프로그램](https://conf.kics.or.kr/2025s/downloadProgram?type=program#page=93), printed p. 91, 21B-1, 19 June 2025; listed as 조용은 (카이로스랩) |
+| 2025 | 「멀티 프레임워크 기반 AI 워크플로우를 지원하는 AIMI 플랫폼 설계」 · coauthor / 공동저자 | [KICS Summer Conference official program](https://conf.kics.or.kr/2025s/downloadProgram?type=program#page=93), 21B-4 · [Proceedings / 논문집](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12360753) |
+| 2025 | 「Materials Project를 활용한 신소재 개발 플랫폼 구축 및 데이터 주도 분석 연구」 · coauthor / 공동저자 | [KICS Summer Conference official program](https://conf.kics.or.kr/2025s/downloadProgram?type=program#page=93), 21B-6 · [Proceedings / 논문집](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12360755) |
 | 2026 | 「소형 언어 모델의 안정적 운영을 위한 실행 하네스 설계: 비단조 현상 및 형식 골격 붕괴 분석」 · first author / 제1저자 | [KICS Summer Conference program / 하계 학술발표회 프로그램, 25A-1](https://conf.kics.or.kr/2026s/downloadProgram?type=program#page=100) |
 | 2027 (scheduled / 발표 예정) | 「반도체 배선용 저비저항 합금 연구를 위한 온톨로지 기반 RAG 프레임워크 개발」 · coauthor / 공동저자 | [34th Korean Conference on Semiconductors / 제34회 한국반도체학술대회 공식 프로그램](https://www.kcsconference.org/2027/program.html), Final Program, undergraduate poster SP-285, 26 January 2027, 16:00–18:00 KST; listed as 조용은 (KAILOS LAB Co. Ltd.) |
 | 2027 (scheduled / 발표 예정) | 「반도체 배선용 저비저항 합금 연구를 위한 온톨로지 기반 RAG 지식 데이터베이스 구축」 · coauthor / 공동저자 | [Official KCS 2027 program / 공식 프로그램](https://www.kcsconference.org/2027/program.html), Final Program, undergraduate poster SP-295, 26 January 2027, 16:00–18:00 KST; listed as 조용은 (KAILOS LAB Co. Ltd.) |
@@ -56,6 +59,12 @@ Original preprint (12 May 2026): [It's Not the Size: Harness Design Determines O
 The KCS 2027 entries verify the official program listing and coauthorship as of 24 December 2026, not completed presentations, proceedings publication or first authorship.
 
 KCS 2027 두 건은 공식 프로그램에서 공동저자 및 발표 예정임을 확인한 기록입니다. 실제 발표 완료나 논문집 출판, 제1저자 실적을 뜻하지 않습니다.
+
+## Public use-case listing / 공개 사례 등재
+
+- 2026: [ITU AI for Good Innovate for Impact Interim Report 2026](https://www.itu.int/pub/T-AI4G-AI4GOOD-2026-3), [official contents](https://www.itu.int/dms_pub/itu-t/opb/ai4g/T-AI4G-AI4GOOD-2026-3-TOC-HTM-E.htm), Track 9, Use Case 11, “AIMI: The Zero-Waste AI Platform Revolutionizing Materials Development.” This corroborates the public profile's report-inclusion statement for AIMI ([KAILOSLAB's platform page](https://www.kailoslab.com/aimi-platform)). It is a project-level listing, not evidence of an individual award, individual presentation, academic citation or independent performance validation.
+
+ITU 공식 보고서 목차에서 AIMI 사례의 등재를 확인했습니다. 회사 프로젝트 차원의 기록이며, 개인 발표·수상 또는 독립적인 성능 검증을 뜻하지 않습니다.
 
 ## Updating this log / 업데이트 기준
 
